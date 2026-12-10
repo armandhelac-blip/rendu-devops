@@ -1,4 +1,4 @@
-public class App {
+public class Inventaire {
 
   private static int nombreArticles = 0;
 
