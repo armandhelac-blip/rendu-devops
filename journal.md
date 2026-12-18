@@ -58,3 +58,7 @@ Lecon : git fetch renouvelle le bail. Apres un fetch, force-with-lease ne proteg
 Git a saute mon commit X' ("le commit applique precedemment a ete saute").
 Ma correction de message n'a pas survecu : X' avait le meme contenu que X, deja dans l'historique via B1.
 Lecon : il fallait corriger le message avant le premier push (etape 10).
+
+## Etape 18 - URLs
+URL du commit : https://github.com/armandhelac-blip/rendu-devops/commit/f2ae4fb18e1561eb63908e01b6572a0d6b0a15ca
+URL de l'issue : https://github.com/armandhelac-blip/rendu-devops/issues/1
