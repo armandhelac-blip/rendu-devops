@@ -53,3 +53,8 @@ force-with-lease a vu que le distant avait bouge (B1) depuis ma derniere synchro
 Si je relancais force-with-lease maintenant, B1 serait.
 Raison : apres le fetch, ma memoire origin/tp05 correspond au distant (B1), donc le bail passe et le force remplace B1 par X'.
 Lecon : git fetch renouvelle le bail. Apres un fetch, force-with-lease ne protege plus, il devient aussi dangereux qu'un --force.
+
+## Etape 15 - apres le rebase
+Git a saute mon commit X' ("le commit applique precedemment a ete saute").
+Ma correction de message n'a pas survecu : X' avait le meme contenu que X, deja dans l'historique via B1.
+Lecon : il fallait corriger le message avant le premier push (etape 10).
