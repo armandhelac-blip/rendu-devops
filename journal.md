@@ -26,3 +26,30 @@ Qui confirme un fast-forward
 ## ÉTAPE 8
 
 git fetch mets à jour le souvenir que mon dépot garde de l'état de GitHub, mais il ne touche pas à ma branche locale main, donc il faut un merge ou un pull pour que le main rattrape
+
+## ÉTAPE 11
+
+Voici le message de rejet verbatim :
+ ! [rejected]        tp05 -> tp05 (non-fast-forward)
+erreur : impossible de pousser des références vers 'https://github.com/armandhelac-blip/rendu-devops.git'
+astuce : Les mises à jour ont été rejetées car le sommet de la branche actuelle est derrière
+astuce : son homologue distant. Si vous souhaitez intégrer les changements distants,
+astuce : utilisez 'git pull' avant de pousser à nouveau.
+astuce : Voir la 'Note à propos des avances rapides' dans 'git push --help' pour plus d'information.
+
+
+
+## Etape 13 - prediction 
+Prediction : je pense que force-with-lease va publier X' et effacer B1
+
+Reponse de Git (verbatim) :
+ ! [rejected]        tp05 -> tp05 (stale info)
+erreur : impossible de pousser des references vers le depot distant
+
+J'avais predit que ca effacerait B1, mais ca a refuse (stale info).
+force-with-lease a vu que le distant avait bouge (B1) depuis ma derniere synchro, donc il protege B1.
+
+## Etape 14 - apres le fetch
+Si je relancais force-with-lease maintenant, B1 serait.
+Raison : apres le fetch, ma memoire origin/tp05 correspond au distant (B1), donc le bail passe et le force remplace B1 par X'.
+Lecon : git fetch renouvelle le bail. Apres un fetch, force-with-lease ne protege plus, il devient aussi dangereux qu'un --force.
